@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title }}</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 3rem; }
+    .card { max-width: 820px; margin: 0 auto; background: #1e293b; padding: 2.5rem; border-radius: 16px; border: 1px solid #334155; }
+    h1 { color: #38bdf8; margin-top: 0; }
+    .badge { display: inline-block; background: #0284c7; color: #fff; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; }
+    a { color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">v{{ version }}</span>
+    <h1>{{ title }}</h1>
+    <p>{{ subtitle }}</p>
+    <ul>
+      {% for feature in features %}
+      <li>{{ feature }}</li>
+      {% endfor %}
+    </ul>
+    <p>OpenAPI Swagger UI: <a href="/docs">/docs</a> | ReDoc: <a href="/redoc">/redoc</a></p>
+  </div>
+</body>
+</html>

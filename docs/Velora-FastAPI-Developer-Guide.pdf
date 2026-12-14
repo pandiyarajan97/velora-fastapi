@@ -1,0 +1,344 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] /Count 9 >>
+endobj
+5 0 obj
+<< /Length 2636 >>
+stream
+0.05 0.09 0.16 rg 46.00 501.89 503.28 265.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 503.28 5.00 re f
+BT /F2 9.5 Tf 0.20 0.83 0.60 rg 72.00 723.89 Td (VELORA FASTAPI FRAMEWORK  |  EDITION 1.0) Tj ET
+BT /F2 34 Tf 1 1 1 rg 72.00 675.89 Td (Developer Guide) Tj ET
+BT /F1 12 Tf 0.82 0.87 0.94 rg 72.00 645.89 Td (FastAPI + SQLAlchemy 2.0 + Pydantic v2 with Laravel Architecture) Tj ET
+BT /F1 10 Tf 0.72 0.78 0.86 rg 72.00 605.89 Td (Build enterprise Python APIs and web apps combining FastAPI's ASGI speed) Tj ET
+BT /F1 10 Tf 0.72 0.78 0.86 rg 72.00 590.89 Td (and automatic OpenAPI /docs with Laravel's IoC Container, Service) Tj ET
+BT /F1 10 Tf 0.72 0.78 0.86 rg 72.00 575.89 Td (Providers, Facades, Route Model Binding, Pydantic FormRequests,) Tj ET
+BT /F1 10 Tf 0.72 0.78 0.86 rg 72.00 560.89 Td (SQLAlchemy 2.0 Eloquent Active Record ORM, Policies, Sanctum/JWT Auth,) Tj ET
+BT /F1 10 Tf 0.72 0.78 0.86 rg 72.00 545.89 Td (Typer Craft CLI, and TestClient.) Tj ET
+BT /F2 8.8 Tf 0.58 0.64 0.72 rg 72.00 523.89 Td (Stack: FastAPI 0.135 + Uvicorn + SQLAlchemy 2.0 + Pydantic v2   |   CLI: python3 craft.py) Tj ET
+BT /F2 14 Tf 0.06 0.09 0.16 rg 46.00 463.89 Td (Table of Contents) Tj ET
+0.06 0.72 0.50 RG 1.2 w 46.00 457.89 m 549.28 457.89 l S
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 437.89 Td (Chapter 1) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 437.89 Td (Architecture, FastAPI Bootstrap & Typer Craft CLI) Tj ET
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 416.89 Td (Chapter 2) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 416.89 Td (IoC Container, Type-Hint Auto-Wiring, Providers & Facades) Tj ET
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 395.89 Td (Chapter 3) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 395.89 Td (Routing, Route Model Binding & HMAC Signed URLs) Tj ET
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 374.89 Td (Chapter 4) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 374.89 Td (Pydantic v2 FormRequests & JsonResource Transformers) Tj ET
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 353.89 Td (Chapter 5) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 353.89 Td (SQLAlchemy 2.0 Eloquent Active Record ORM & Migrations) Tj ET
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 332.89 Td (Chapter 6) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 332.89 Td (Authentication \(Sanctum/JWT\), Policies, bcrypt & Fernet) Tj ET
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 311.89 Td (Chapter 7) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 311.89 Td (Queues, Cache, Mail, Notifications, Storage & Scheduler) Tj ET
+BT /F2 10 Tf 0.02 0.52 0.36 rg 52.00 290.89 Td (Chapter 8) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.30 rg 122.00 290.89 Td (Testing with FastAPI TestClient & Production Deployment) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1993 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 1: Architecture & FastAPI Bootstrap) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 742.89 Td (Velora FastAPI wraps a real FastAPI ASGI application \(bootstrap.app:fastapi_app\) inside) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 728.89 Td (Laravel's structured lifecycle: EnvLoader \(.env\), ConfigRepository \(config/*.py\),) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 714.89 Td (VeloraServiceProvider, AppServiceProvider, RequestContextMiddleware \(contextvars scoped) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 700.89 Td (IoC bindings\), CORS, Security Headers, and centralized Laravel-format exception) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 686.89 Td (handlers.) Tj ET
+0.07 0.10 0.17 rg 46.00 582.69 503.28 85.20 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 649.89 Td (cd /Users/pandiyarajanss/Documents/framework/velora-fastapi) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 638.69 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 627.49 Td (python3 craft.py migrate) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 616.29 Td (python3 craft.py db:seed) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 605.09 Td (python3 craft.py route:list) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 593.89 Td (python3 craft.py serve --port 8000 --reload) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 567.69 Td (Once running, visit:) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 553.69 Td (* Web Jinja2 View: http://127.0.0.1:8000/) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 539.69 Td (* Interactive OpenAPI Swagger UI: http://127.0.0.1:8000/docs) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 525.69 Td (* ReDoc: http://127.0.0.1:8000/redoc) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 2 of 9) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1995 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 2: IoC Container, Service Providers & Facades) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 742.89 Td (Velora's Container supports bind, singleton, scoped \(contextvars\),) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 728.89 Td (when\(\).needs\(\).give\(\), tag/tagged, extend, and automatic Python type-hint constructor) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 714.89 Td (injection:) Tj ET
+0.07 0.10 0.17 rg 46.00 610.69 503.28 85.20 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 677.89 Td (class OrderService:) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 666.69 Td (    def __init__\(self, db: DatabaseManager, mail: Mailer\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 655.49 Td (        self.db = db) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 644.29 Td (        self.mail = mail) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 633.09 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 621.89 Td (service = app.make\(OrderService\)) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 595.69 Td (Service Providers register and boot services in config/app.py:) Tj ET
+0.07 0.10 0.17 rg 46.00 502.69 503.28 74.00 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 558.69 Td (class AppServiceProvider\(ServiceProvider\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 547.49 Td (    def boot\(self\) -> None:) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 536.29 Td (        self.app.make\("auth"\).set_user_model\(User\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 525.09 Td (        self.app.make\("gate"\).policy\(Post, PostPolicy\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 513.89 Td (        self.app.make\("router"\).model\("post", Post\)) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 3 of 9) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2457 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 3: Routing, Route Model Binding & Signed URLs) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 742.89 Td (Routes defined with the Route facade automatically mount onto FastAPI's router and) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 728.89 Td (OpenAPI schema:) Tj ET
+0.07 0.10 0.17 rg 46.00 557.49 503.28 152.40 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 691.89 Td (from velora import Route, URL, abort) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 680.69 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 669.49 Td (with Route.group\({"prefix": "api", "middleware": ["api"], "tags": ["Posts"]}\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 658.29 Td (    Route.get\("/posts", \(PostController, "index"\)\).name\("posts.index"\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 647.09 Td (    Route.get\("/posts/{post}", \(PostController, "show"\)\).name\("posts.show"\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 635.89 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 624.69 Td (    with Route.group\({"middleware": ["auth:api"]}\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 613.49 Td (        Route.post\("/posts", \(PostController, "store"\)\).name\("posts.store"\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 602.29 Td (        Route.match\(["PUT", "PATCH"], "/posts/{post}", \(PostController, "update"\)\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 591.09 Td (.name\("posts.update"\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 579.89 Td (        Route.delete\("/posts/{post}", \(PostController, "destroy"\)\).name\("posts.des) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 568.69 Td (troy"\)) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 542.49 Td (Generate & verify HMAC-SHA256 expiring URLs:) Tj ET
+0.07 0.10 0.17 rg 46.00 471.89 503.28 51.60 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 505.49 Td (invite_url = URL.temporary_signed_route\("invites.accept", 900, {"id": 42}\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 494.29 Td (if not URL.has_valid_signature\(request\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 483.09 Td (    abort\(403, "Invalid or expired signature."\)) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 4 of 9) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 2361 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 4: Pydantic v2 FormRequests & JsonResource Transformers) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 742.89 Td (Combine Pydantic v2 schema validation with Laravel authorize\(\) and 422 {"message": ...,) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 728.89 Td ("errors": ...} error payloads:) Tj ET
+0.07 0.10 0.17 rg 46.00 479.09 503.28 230.80 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 691.89 Td (from pydantic import Field) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 680.69 Td (from velora import FormRequest, JsonResource) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 669.49 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 658.29 Td (class StorePostRequest\(FormRequest\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 647.09 Td (    title: str = Field\(min_length=3, max_length=150\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 635.89 Td (    body: str = Field\(min_length=10\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 624.69 Td (    published: bool = True) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 613.49 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 602.29 Td (    def authorize\(self, request, user\) -> bool:) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 591.09 Td (        return user is not None) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 579.89 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 568.69 Td (class PostResource\(JsonResource\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 557.49 Td (    def to_dict\(self, request=None\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 546.29 Td (        return {) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 535.09 Td (            "id": self.resource.id,) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 523.89 Td (            "title": self.resource.title,) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 512.69 Td (            "author": self.when_loaded\("author", lambda a: {"id": a.id, "name": a.) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 501.49 Td (name}\),) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 490.29 Td (        }) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 5 of 9) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3294 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 5: SQLAlchemy 2.0 Eloquent Active Record ORM) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 742.89 Td (Models inherit from velora.Model \(DeclarativeBase\), gaining Laravel's Active Record API) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 46.00 728.89 Td (on top of SQLAlchemy 2.0 \(Mapped, mapped_column, relationship, selectinload\):) Tj ET
+0.07 0.10 0.17 rg 46.00 400.69 503.28 309.20 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 691.89 Td (from sqlalchemy import Boolean, ForeignKey, Integer, String, Text) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 680.69 Td (from sqlalchemy.orm import Mapped, mapped_column, relationship) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 669.49 Td (from velora import Model, SoftDeleteMixin, TimestampMixin) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 658.29 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 647.09 Td (class Post\(Model, TimestampMixin, SoftDeleteMixin\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 635.89 Td (    __tablename__ = "posts") Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 624.69 Td (    id: Mapped[int] = mapped_column\(Integer, primary_key=True, autoincrement=True\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 613.49 Td (    user_id: Mapped[int] = mapped_column\(ForeignKey\("users.id", ondelete="CASCADE") Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 602.29 Td (\)\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 591.09 Td (    title: Mapped[str] = mapped_column\(String\(150\)\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 579.89 Td (    body: Mapped[str] = mapped_column\(Text\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 568.69 Td (    published: Mapped[bool] = mapped_column\(Boolean, default=True\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 557.49 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 546.29 Td (    author = relationship\("User", back_populates="posts"\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 535.09 Td (    fillable = ["user_id", "title", "body", "published"]) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 523.89 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 512.69 Td (    @staticmethod) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 501.49 Td (    def scope_published\(query\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 490.29 Td (        return query.where\(Post.published.is_\(True\)\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 479.09 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 467.89 Td (# Expressive queries & eager loading) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 456.69 Td (posts = Post.with_relations\("author", "tags"\).published\(\).latest\("id"\).paginate\(10) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 445.49 Td (, 1\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 434.29 Td (post = Post.find_or_fail\(1\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 423.09 Td (post.delete\(\)   # Soft delete \(sets deleted_at\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 411.89 Td (post.restore\(\)  # Restores row) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 6 of 9) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 1357 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 6: Authentication, Policies, Encryption & Hashing) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 742.89 Td (* Hashing \(Hash\): Native bcrypt \(Hash.make\(\), Hash.check\(\)\).) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 728.89 Td (* Encryption \(Crypt\): cryptography.fernet.Fernet authenticated encryption) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 714.89 Td (  \(Crypt.encrypt\(\), Crypt.decrypt\(\)\).) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 700.89 Td (* Auth \(Auth\): Revocable Sanctum Personal Access Tokens \(personal_access_tokens table\)) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 686.89 Td (  + python-jose HS256 JWT fallback \(Auth.issue_token\(\), Auth.user\(\),) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 672.89 Td (  Depends\(Auth.require\(\)\)\).) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 658.89 Td (* Authorization \(Gate & Policy\): Gate.policy\(Post, PostPolicy\),) Tj ET
+BT /F1 9.8 Tf 0.16 0.21 0.29 rg 56.00 644.89 Td (  Gate.authorize\("update", post\).) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 7 of 9) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 1722 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 7: Queues, Cache, Mail, Notifications, Storage & Scheduler) Tj ET
+0.07 0.10 0.17 rg 46.00 579.29 503.28 163.60 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 724.89 Td (from velora import Cache, Job, Mail, Queue, Schedule, Storage) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 713.69 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 702.49 Td (class SendDigestJob\(Job\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 691.29 Td (    def handle\(self, app=None\):) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 680.09 Td (        app.make\("mail"\).to\(self.email\).send\(DigestMail\(\)\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 668.89 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 657.69 Td (SendDigestJob.dispatch\(email="taylor@velora.dev"\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 646.49 Td (Queue.drain\(\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 635.29 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 624.09 Td (Cache.remember\("stats", 300, lambda: compute_stats\(\)\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 612.89 Td (Cache.lock\("billing", 30\).block\(5, lambda: run_billing\(\)\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 601.69 Td (Storage.disk\("local"\).put\("exports/report.csv", csv_data\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 590.49 Td (Schedule.call\(lambda _a: cleanup\(\), "cleanup"\).daily_at\("02:00"\)) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 8 of 9) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 2384 >>
+stream
+0.93 0.98 0.96 rg 46.00 761.89 503.28 30.00 re f
+0.06 0.72 0.50 rg 46.00 761.89 4.00 30.00 re f
+BT /F2 12.5 Tf 0.05 0.09 0.16 rg 58.00 771.89 Td (Chapter 8: Testing with FastAPI TestClient & Production Deployment) Tj ET
+0.07 0.10 0.17 rg 46.00 556.89 503.28 186.00 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 724.89 Td (from bootstrap.app import create_application) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 713.69 Td (from velora.testing import TestCase) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 702.49 Td (from app.Models.user import User) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 691.29 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 680.09 Td (v_app, _, _ = create_application\(\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 668.89 Td (v_app.make\("migrator"\).run\(\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 657.69 Td (client = TestCase\(v_app\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 646.49 Td () Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 635.29 Td (user = User.create\({"name": "Ada", "email": "ada@velora.dev", "password": "x"}\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 624.09 Td (res = client.acting_as\(user\).post_json\("/api/posts", {) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 612.89 Td (    "title": "Tested via FastAPI TestClient",) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 601.69 Td (    "body": "Full-stack ASGI test with SQLAlchemy and Pydantic.",) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 590.49 Td (}\)) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 579.29 Td (res.assert_created\(\).assert_json\({"data": {"title": "Tested via FastAPI TestClient) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 568.09 Td ("}}\)) Tj ET
+BT /F2 11 Tf 0.02 0.52 0.36 rg 46.00 537.89 Td (Production Commands) Tj ET
+0.07 0.10 0.17 rg 46.00 454.09 503.28 62.80 re f
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 498.89 Td (python3 craft.py key:generate) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 487.69 Td (python3 craft.py config:cache) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 476.49 Td (python3 craft.py migrate) Tj ET
+BT /F3 8.3 Tf 0.88 0.92 0.97 rg 56.00 465.29 Td (uvicorn bootstrap.app:fastapi_app --host 0.0.0.0 --port 8000 --workers 4) Tj ET
+0.85 0.88 0.92 RG 0.5 w 46.0 40 m 549.28 40 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 46.0 26 Td (Velora FastAPI Framework -- Developer Guide) Tj ET
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 490.28 26 Td (Page 9 of 9) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000334 00000 n 
+0000003022 00000 n 
+0000003174 00000 n 
+0000005219 00000 n 
+0000005371 00000 n 
+0000007418 00000 n 
+0000007571 00000 n 
+0000010081 00000 n 
+0000010235 00000 n 
+0000012649 00000 n 
+0000012803 00000 n 
+0000016150 00000 n 
+0000016304 00000 n 
+0000017714 00000 n 
+0000017868 00000 n 
+0000019643 00000 n 
+0000019797 00000 n 
+0000022234 00000 n 
+0000022388 00000 n 
+trailer
+<< /Size 24 /Root 23 0 R >>
+startxref
+22438
+%%EOF
